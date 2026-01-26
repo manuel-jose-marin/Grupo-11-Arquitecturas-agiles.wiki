@@ -4,16 +4,16 @@
 
 | ID     | Fuente              | Estímulo                 | Ambiente           | Respuesta                    | Medida            |
 |--------|----------------------|--------------------------|--------------------|------------------------------|-------------------|
-| ARQ-01 | Usuario final        | Busca hospedaje          | Operación normal   | Ver resultados               | < 800 ms (p95)    |
-| ARQ-02 | Usuario final        | Busca hospedaje          | Pico de carga      | Ver resultados               | < 1 s (p95)       |
-| ARQ-03 | Sistema de Reservas  | Consulta disponibilidad  | Operación normal   | Disponibilidad actualizada   | < 200 ms (p99)    |
-| ARQ-04 | Sistema de Reservas  | Selecciona habitación    | Alta concurrencia  | Bloqueo temporal             | < 100 ms          |
-| ARQ-05 | Usuario final        | Confirma reserva         | Operación normal   | Reserva confirmada           | < 1.5 s (p95)     |
-| ARQ-06 | Usuario final        | Realiza pago             | Operación normal   | Pago exitoso                 | < 3 s (p95)       |
-| ARQ-07 | Sistema de Reservas  | Falla proveedor pago     | Operación normal   | Reserva pendiente            | Sin impacto       |
-| ARQ-08 | Plataforma           | Aumento de usuarios      | Pico de tráfico    | Escala horizontal            | 800 TPM           |
-| ARQ-09 | Usuario final        | Falla región             | Desastre           | Redirección tráfico          | RTO < 15 min      |
-| ARQ-10 | Seguridad            | Procesa tarjetas         | Operación normal   | Datos protegidos             | PCI-DSS 100%      |
+| [ARQ-01](https://github.com/manuel-jose-marin/Grupo-11-Arquitecturas-agiles/issues/1) | Usuario final        | Busca hospedaje          | Operación normal   | Ver resultados               | < 800 ms (p95)    |
+| [ARQ-02](https://github.com/manuel-jose-marin/Grupo-11-Arquitecturas-agiles/issues/2) | Usuario final        | Busca hospedaje          | Pico de carga      | Ver resultados               | < 1 s (p95)       |
+| [ARQ-03](https://github.com/manuel-jose-marin/Grupo-11-Arquitecturas-agiles/issues/3) | Sistema de Reservas  | Consulta disponibilidad  | Operación normal   | Disponibilidad actualizada   | < 200 ms (p99)    |
+| [ARQ-04](https://github.com/manuel-jose-marin/Grupo-11-Arquitecturas-agiles/issues/4) | Sistema de Reservas  | Selecciona habitación    | Alta concurrencia  | Bloqueo temporal             | < 100 ms          |
+| [ARQ-05](https://github.com/manuel-jose-marin/Grupo-11-Arquitecturas-agiles/issues/5) | Usuario final        | Confirma reserva         | Operación normal   | Reserva confirmada           | < 1.5 s (p95)     |
+| [ARQ-06](https://github.com/manuel-jose-marin/Grupo-11-Arquitecturas-agiles/issues/6) | Usuario final        | Realiza pago             | Operación normal   | Pago exitoso                 | < 3 s (p95)       |
+| [ARQ-07](https://github.com/manuel-jose-marin/Grupo-11-Arquitecturas-agiles/issues/7) | Sistema de Reservas  | Falla proveedor pago     | Operación normal   | Reserva pendiente            | Sin impacto       |
+| [ARQ-08](https://github.com/manuel-jose-marin/Grupo-11-Arquitecturas-agiles/issues/8) | Plataforma           | Aumento de usuarios      | Pico de tráfico    | Escala horizontal            | 800 TPM           |
+| [ARQ-09](https://github.com/manuel-jose-marin/Grupo-11-Arquitecturas-agiles/issues/9) | Usuario final        | Falla región             | Desastre           | Redirección tráfico          | RTO < 15 min      |
+| [ARQ-10](https://github.com/manuel-jose-marin/Grupo-11-Arquitecturas-agiles/issues/10) | Seguridad            | Procesa tarjetas         | Operación normal   | Datos protegidos             | PCI-DSS 100%      |
 
 ---
 
