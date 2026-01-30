@@ -1,8 +1,4 @@
-# ASR — TravelHub (12)
-
-> Formato estándar: **Como / Cuando / Dado que / Yo quiero / Para que / Esto debe suceder**
-
----
+# ASR — TravelHub 
 
 ## ASR enfocados únicamente en **Disponibilidad** 
 
