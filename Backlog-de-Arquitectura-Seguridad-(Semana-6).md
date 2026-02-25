@@ -269,4 +269,3 @@ ASR-SEC-06 | Protección del inventario ante reservas provisionales masivas | De
 
 ---
 
-*Universidad de los Andes — MISW4202 — 2026-11 — Grupo 11*
