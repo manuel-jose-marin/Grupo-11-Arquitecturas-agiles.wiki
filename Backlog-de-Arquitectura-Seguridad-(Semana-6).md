@@ -1,13 +1,5 @@
 # ASR-SEC — Historias de Arquitectura de Seguridad
 
-**Proyecto:** TravelHub — Transformación Digital de la Plataforma de Reservas Hoteleras  
-**Módulo:** 6 — Seguridad  
-**Sprint:** 2  
-**Grupo:** 11  
-**Formato:** `Como — Cuando — En — Quiero — Para — Esto debe suceder`
-
----
-
 ## Índice
 
 ### Usuario 1: Viajero Registrado Malintencionado
@@ -36,7 +28,7 @@
 
 ## Usuario 1: Viajero Registrado Malintencionado
 
-> Usuario final con cuenta activa en TravelHub que, de forma deliberada o aprovechando vulnerabilidades del sistema, busca obtener ventajas indebidas: acceder a reservas ajenas, modificar precios, duplicar transacciones de pago o escalar privilegios para consultar información de otros viajeros o propiedades.
+> Usuario final con cuenta activa que busca obtener ventajas indebidas: acceder a reservas ajenas, explotar fallas de control de acceso, manipular solicitudes en checkout, forzar estados de pago inconsistentes o abusar del “hold” del carrito para bloquear inventario temporal.
 
 ---
 
@@ -144,7 +136,7 @@
 
 ## Usuario 2: Administrador de Hotel Asociado Deshonesto
 
-> Representante de una propiedad hotelera con acceso al portal estratégico de TravelHub que, haciendo uso indebido de sus credenciales o explotando la integración PMS, manipula tarifas, disponibilidad o datos de reservas para obtener beneficios económicos, ocultar comisiones o sabotear la operación de la plataforma.
+> Representante de una propiedad con acceso al portal de aliados y/o integración PMS (webhooks/APIs) que puede manipular tarifas, disponibilidad, políticas o reservas para beneficio económico, ocultar comisiones, sabotear sincronización o extraer información comercial de terceros.
 
 ---
 
