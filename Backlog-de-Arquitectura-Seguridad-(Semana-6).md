@@ -17,8 +17,8 @@
 
 | ID | Historia | STRIDE | Atributo |
 |---|---|---|---|
-| [ASR-SEC-07](#asr-sec-07) | El sistema debe prevenir la suplantación de identidad en accesos administrativos. | Suplantación | Confidencialidad |
-| [ASR-SEC-08](#asr-sec-08) | El sistema debe garantizar la integridad de los mensajes de sincronización con sistemas PMS| Alteración | Integridad |
+| [ASR-SEC-07](#asr-sec-07) | prevenir la suplantación de identidad en accesos administrativos. | Suplantación | Confidencialidad |
+| [ASR-SEC-08](#asr-sec-08) | garantizar la integridad de los mensajes de sincronización con sistemas PMS| Alteración | Integridad |
 | [ASR-SEC-09](#asr-sec-09) | Registro inmutable de confirmaciones de reserva con firma digital | Repudio | Integridad |
 | [ASR-SEC-10](#asr-sec-10) | Aislamiento de datos por propiedad en el portal estratégico | Divulgación de Información | Confidencialidad |
 | [ASR-SEC-11](#asr-sec-11) | Rate limiting y circuit breaker en sincronización PMS masiva | Denegación de Servicio | Disponibilidad / Integridad |
@@ -142,7 +142,7 @@
 
 ## ASR-SEC-07
 
-**El sistema debe prevenir la suplantación de identidad en accesos administrativos.**
+** prevenir la suplantación de identidad en accesos administrativos.**
 
 | Campo | Descripción |
 |---|---|
@@ -159,7 +159,7 @@
 
 ## ASR-SEC-08
 
-**El sistema debe garantizar la integridad de los mensajes de sincronización con sistemas PMS**
+** garantizar la integridad de los mensajes de sincronización con sistemas PMS**
 
 | Campo | Descripción |
 |---|---|
