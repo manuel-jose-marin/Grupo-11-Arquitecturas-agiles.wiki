@@ -111,7 +111,7 @@
 | **Como** | viajero registrado de TravelHub |
 | **Cuando** | realizo cualquier solicitud a la API REST de la plataforma (consulta de reservas, historial, datos de perfil, información de check-in/out) |
 | **En** | la capa de autorización de los microservicios de TravelHub, en condiciones normales de operación |
-| **Quiero** | que el sistema valide en cada petición que el token JWT sea auténtico y vigente, y que el recurso solicitado pertenezca al usuario del token, rechazando con HTTP 403 cualquier intento de acceso a reservas, nombres, documentos o habitaciones de otros viajeros mediante parámetros manipulados o endpoints no documentados |
+| **Quiero** | Quiero que el sistema valide en cada petición que el usuario solo pueda acceder a recursos de los cuales es propietario o está autorizado, rechazando cualquier intento de acceso a información de otros viajeros. |
 | **Para** | asegurar que ningún viajero con sesión activa pueda elevar sus privilegios o explotar referencias directas a objetos (IDOR) para acceder a información confidencial de otros usuarios de la plataforma |
 | **Esto debe suceder** | el 100% de las peticiones recibidas por la API, sin excepción |
 
@@ -128,7 +128,7 @@
 | **Como** | TravelHub como gestor del inventario hotelero |
 | **Cuando** | un usuario genera de forma automatizada un volumen inusualmente alto de solicitudes de búsqueda o crea múltiples reservas provisionales (hold de 15 minutos) en un período corto de tiempo sin completarlas |
 | **En** | el microservicio de reservas y el motor de inventario de TravelHub, especialmente durante temporadas de alta demanda (Semana Santa, Navidad, promociones especiales) |
-| **Quiero** | que el sistema detecte patrones de comportamiento abusivo mediante rate limiting por usuario/IP, limite el número de reservas provisionales activas simultáneas por cuenta, y libere automáticamente los holds de forma prioritaria cuando se detecte comportamiento sospechoso |
+| **Quiero** | Quiero que el sistema prevenga el agotamiento del inventario temporal causado por comportamientos abusivos, garantizando la disponibilidad del servicio de reservas y la consistencia del inventario.|
 | **Para** | impedir que un atacante agote el inventario temporal disponible, bloquee habitaciones reales para usuarios legítimos y sature la base de datos, garantizando la disponibilidad del servicio de reservas para todos los usuarios |
 | **Esto debe suceder** | el 100% del tiempo que el sistema esté en operación, con respuesta de alerta en menos de 30 segundos ante detección de patrón abusivo |
 
@@ -142,7 +142,7 @@
 
 ## ASR-SEC-07
 
-**Autenticación multifactor obligatoria para acceso administrativo de hotel**
+**El sistema debe prevenir la suplantación de identidad en accesos administrativos.**
 
 | Campo | Descripción |
 |---|---|
@@ -151,7 +151,7 @@
 | **Como** | administrador legítimo de una propiedad hotelera asociada a TravelHub |
 | **Cuando** | inicio sesión en el portal estratégico de TravelHub para gestionar reservas, tarifas, reportes de ocupación y contratos de comisión |
 | **En** | el sistema de autenticación del portal estratégico de TravelHub, en condiciones normales de operación |
-| **Quiero** | que el sistema exija autenticación multifactor (MFA) obligatoria en cada inicio de sesión, utilice tokens de sesión de vida corta con invalidación inmediata al cerrar sesión, y registre toda sesión activa con IP, dispositivo y timestamp para detección de sesiones duplicadas o usurpadas |
+| **Quiero** | que el sistema prevenga la suplantación de identidad en accesos administrativos al portal estratégico. |
 | **Para** | garantizar que un atacante que obtenga credenciales de otro hotel por ingeniería social o phishing no pueda suplantar su identidad en el portal y acceder a sus tarifas, contratos de comisión ni reservas confirmadas |
 | **Esto debe suceder** | el 100% de los accesos al portal estratégico de TravelHub, sin excepción |
 
@@ -159,7 +159,7 @@
 
 ## ASR-SEC-08
 
-**Validación criptográfica de mensajes de sincronización PMS**
+**El sistema debe garantizar la integridad de los mensajes de sincronización con sistemas PMS**
 
 | Campo | Descripción |
 |---|---|
@@ -168,7 +168,7 @@
 | **Como** | TravelHub como receptor de actualizaciones de inventario hotelero |
 | **Cuando** | recibo un mensaje de sincronización de disponibilidad o tarifas proveniente del sistema PMS de un hotel asociado a través de un webhook |
 | **En** | el microservicio de integración PMS de TravelHub, en condiciones normales de operación |
-| **Quiero** | que cada mensaje de sincronización entrante lleve una firma HMAC-SHA256 generada con una clave secreta exclusiva por hotel, que el sistema verifique dicha firma antes de aplicar cualquier cambio al inventario, y que rechace y alerte sobre cualquier mensaje cuya firma sea inválida o ausente |
+| **Quiero** | que el sistema garantice la integridad y autenticidad de los mensajes de sincronización recibidos desde los sistemas PMS de los hoteles asociados antes de aplicar cambios al inventario. |
 | **Para** | asegurar que solo actualizaciones legítimas y no manipuladas provenientes del PMS autorizado de cada hotel modifiquen el inventario publicado en la plataforma |
 | **Esto debe suceder** | el 100% de los eventos de sincronización PMS recibidos por la plataforma |
 
