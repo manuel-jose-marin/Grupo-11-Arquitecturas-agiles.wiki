@@ -142,7 +142,7 @@
 
 ## ASR-SEC-07
 
-** prevenir la suplantación de identidad en accesos administrativos.**
+**prevenir la suplantación de identidad en accesos administrativos.**
 
 | Campo | Descripción |
 |---|---|
@@ -159,7 +159,7 @@
 
 ## ASR-SEC-08
 
-** garantizar la integridad de los mensajes de sincronización con sistemas PMS**
+**garantizar la integridad de los mensajes de sincronización con sistemas PMS**
 
 | Campo | Descripción |
 |---|---|
