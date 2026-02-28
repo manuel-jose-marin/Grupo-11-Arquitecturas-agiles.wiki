@@ -60,7 +60,7 @@
 | **Como** | viajero legítimo de TravelHub |
 | **Cuando** | envío mis datos de pago (número de tarjeta, CVV, fecha de vencimiento) desde el navegador o la app móvil hacia el servicio de pagos de TravelHub durante el proceso de checkout |
 | **En** | el canal de comunicación entre el cliente y el microservicio de pagos de TravelHub, en operación normal |
-| **Quiero** | que toda la transmisión se realice cifrada bajo TLS 1.2 o superior, que los datos de tarjeta sean tokenizados en el cliente antes de enviarse, y que el servidor rechace cualquier conexión que no cumpla con estos estándares |
+| **Quiero** | que la transmisión de mis datos financieros se realice bajo cifrado TLS 1.2 o superior y que la plataforma utilice tokenización para que nunca se almacenen datos crudos de tarjeta en el sistema |
 | **Para** | impedir que un atacante pueda interceptar o leer mis datos financieros sensibles durante la transmisión |
 | **Esto debe suceder** | el 100% de las transacciones de pago procesadas en la plataforma |
 
