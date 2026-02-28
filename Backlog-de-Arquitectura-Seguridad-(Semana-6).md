@@ -233,7 +233,7 @@
 |---|---|
 | **Atributo** | Integridad |
 | **STRIDE** | Elevación de Privilegios |
-| **Como** | TravelHub como custodio de los acuerdos comerciales con hoteles y agencias |
+| **Como** | administrador de plataforma TravelHub responsable de contratos y comisiones |
 | **Cuando** | se intenta realizar cualquier modificación a los porcentajes de comisión, términos contractuales o configuraciones de pago asociados a una propiedad hotelera |
 | **En** | el sistema de gestión de contratos y comisiones de TravelHub, operando normalmente |
 | **Quiero** | que dichas modificaciones solo puedan ser ejecutadas por usuarios con el rol `Administrador TravelHub` autenticado con MFA, que el sistema invalide tokens vencidos y registre cada cambio en un log de auditoría (usuario, valores anterior/nuevo, timestamp e IP) |
