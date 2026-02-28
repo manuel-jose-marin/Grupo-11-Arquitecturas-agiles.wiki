@@ -235,7 +235,7 @@
 | **STRIDE** | Elevación de Privilegios |
 | **Como** | TravelHub como custodio de los acuerdos comerciales con hoteles y agencias |
 | **Cuando** | se intenta realizar cualquier modificación a los porcentajes de comisión, términos contractuales o configuraciones de pago asociados a una propiedad hotelera |
-| **En** | el microservicio de gestión de contratos y comisiones de TravelHub, en condiciones normales de operación |
+| **En** | el sistema de gestión de contratos y comisiones de TravelHub, operando normalmente |
 | **Quiero** | que dichas modificaciones solo puedan ser ejecutadas por usuarios con el rol `Administrador TravelHub` autenticado con MFA, que el sistema invalide tokens vencidos y registre cada cambio en un log de auditoría (usuario, valores anterior/nuevo, timestamp e IP) |
 | **Para** | garantizar que ningún administrador de hotel pueda elevar privilegios ni modificar sus condiciones contractuales fuera de los flujos de aprobación definidos |
 | **Esto debe suceder** | el 100% de los intentos de modificación de datos contractuales o de configuración de comisiones, aprobados o rechazados |
