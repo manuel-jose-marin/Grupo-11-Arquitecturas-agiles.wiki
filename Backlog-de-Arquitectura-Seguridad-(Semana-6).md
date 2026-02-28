@@ -218,7 +218,7 @@
 | **STRIDE** | Denegación de Servicio |
 | **Como** | TravelHub como gestor de la sincronización de inventario en tiempo real |
 | **Cuando** | un PMS integrado de un hotel asociado envía un volumen anormalmente alto de eventos de actualización de disponibilidad con datos contradictorios |
-| **En** | el microservicio de sincronización de inventario PMS de TravelHub, en condiciones normales de operación |
+| **En** | el servicio de sincronización de inventario de TravelHub, operando normalmente |
 | **Quiero** | que el sistema aplique rate limiting por origen PMS, active un circuit breaker que suspenda automáticamente la sincronización de esa propiedad ante comportamiento abusivo, y genere una alerta operacional inmediata, sin afectar la sincronización de los demás hoteles |
 | **Para** | prevenir tormentas de eventos que saturen los microservicios, generen inconsistencias en el inventario global y degraden la disponibilidad del motor de búsqueda y reservas |
 | **Esto debe suceder** | el 100% del tiempo que el sistema esté en operación, con activación del circuit breaker en menos de 10 segundos ante detección de patrón abusivo |
