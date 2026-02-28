@@ -219,7 +219,7 @@
 | **Como** | administrador de la plataforma TravelHub responsable del inventario |
 | **Cuando** | un PMS integrado de un hotel asociado envía un volumen anormalmente alto de eventos de actualización de disponibilidad con datos contradictorios |
 | **En** | el servicio de sincronización de inventario de TravelHub, operando normalmente |
-| **Quiero** | qque el sistema limite automáticamente solicitudes anómalas provenientes de un PMS, suspenda temporalmente su sincronización ante comportamientos abusivos y garantice que la operación de los demás hoteles no se vea afectada |
+| **Quiero** | que el sistema limite automáticamente solicitudes anómalas provenientes de un PMS, suspenda temporalmente su sincronización ante comportamientos abusivos y garantice que la operación de los demás hoteles no se vea afectada |
 | **Para** | prevenir tormentas de eventos que saturen los microservicios, generen inconsistencias en el inventario global y degraden la disponibilidad del motor de búsqueda y reservas |
 | **Esto debe suceder** | el 100% del tiempo que el sistema esté en operación, con activación del circuit breaker en menos de 10 segundos ante detección de patrón abusivo |
 
