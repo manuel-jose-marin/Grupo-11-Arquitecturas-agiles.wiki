@@ -236,6 +236,6 @@
 | **Como** | administrador de plataforma TravelHub responsable de contratos y comisiones |
 | **Cuando** | se intenta realizar cualquier modificación a los porcentajes de comisión, términos contractuales o configuraciones de pago asociados a una propiedad hotelera |
 | **En** | el sistema de gestión de contratos y comisiones de TravelHub, operando normalmente |
-| **Quiero** | qque dichas modificaciones solo puedan ser ejecutadas por usuarios autorizados con autenticación reforzada y que cada cambio quede debidamente registrado en un mecanismo de auditoría |
+| **Quiero** | que dichas modificaciones solo puedan ser ejecutadas por usuarios autorizados con autenticación reforzada y que cada cambio quede debidamente registrado en un mecanismo de auditoría |
 | **Para** | garantizar que ningún administrador de hotel pueda elevar privilegios ni modificar sus condiciones contractuales fuera de los flujos de aprobación definidos |
 | **Esto debe suceder** | el 100% de los intentos de modificación de datos contractuales o de configuración de comisiones, aprobados o rechazados |
