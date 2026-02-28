@@ -166,10 +166,10 @@
 | **Atributo** | Integridad |
 | **STRIDE** | Alteración |
 | **Como** | TravelHub como receptor de actualizaciones de inventario hotelero |
-| **Cuando** | recibo un mensaje de sincronización de disponibilidad o tarifas proveniente del sistema PMS de un hotel asociado a través de un webhook |
+| **Cuando** | recibo un mensaje de sincronización de disponibilidad o tarifas desde el PMS de un hotel asociado |
 | **En** | el microservicio de integración PMS de TravelHub, en condiciones normales de operación |
-| **Quiero** | que el sistema garantice la integridad y autenticidad de los mensajes de sincronización recibidos desde los sistemas PMS de los hoteles asociados antes de aplicar cambios al inventario. |
-| **Para** | asegurar que solo actualizaciones legítimas y no manipuladas provenientes del PMS autorizado de cada hotel modifiquen el inventario publicado en la plataforma |
+| **Quiero** | que cada hotel tenga un mecanismo de autenticación e integridad **propio y exclusivo** para sus mensajes, y que TravelHub valide **obligatoriamente** que el mensaje proviene del hotel correcto y no fue modificado antes de aplicar cambios de inventario |
+| **Para** | asegurar que solo actualizaciones legítimas del PMS autorizado modifiquen el inventario publicado y evitar manipulación o suplantación de mensajes |
 | **Esto debe suceder** | el 100% de los eventos de sincronización PMS recibidos por la plataforma |
 
 ---
@@ -183,10 +183,10 @@
 | **Atributo** | Integridad |
 | **STRIDE** | Repudio |
 | **Como** | TravelHub como intermediario entre viajeros y hoteles asociados |
-| **Cuando** | un hotel asociado confirma la disponibilidad de una habitación y acepta una reserva a través del portal estratégico o de la integración PMS |
+| **Cuando** | un hotel confirma, modifica o cancela una reserva desde el portal o desde su integración PMS |
 | **En** | el servicio de auditoría y gestión de reservas de TravelHub, en condiciones normales de operación |
-| **Quiero** | que cada confirmación de reserva quede registrada en un log de auditoría inmutable con firma digital del hotel, timestamp, referencia al contrato vigente, datos del huésped y monto acordado, almacenado en una tabla append-only no modificable por el hotel |
-| **Para** | garantizar que ninguna confirmación de reserva pueda ser repudiada posteriormente por el hotel alegando que su PMS nunca recibió la confirmación |
+| **Quiero** | qque cada confirmación/modificación/cancelación quede registrada en una bitácora inmutable y verificable, atribuida al hotel (identidad del hotel/cuenta/entidad), con timestamp, referencia al contrato vigente, datos relevantes de la reserva (huésped, habitación, fechas, monto acordado) y el resultado de la operación |
+| **Para** | impedir el repudio posterior por parte del hotel, garantizando evidencia de que la acción fue ejecutada por su canal autorizado y bajo el contrato aplicable |
 | **Esto debe suceder** | el 100% de las confirmaciones, modificaciones y cancelaciones de reservas procesadas en la plataforma |
 
 ---
