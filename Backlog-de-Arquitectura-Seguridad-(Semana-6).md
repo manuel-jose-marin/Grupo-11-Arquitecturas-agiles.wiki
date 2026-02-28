@@ -42,7 +42,7 @@
 | **STRIDE** | Suplantación |
 | **Como** | viajero legítimo de TravelHub |
 | **Cuando** | intento iniciar sesión desde un dispositivo, ubicación o dirección IP no reconocidos previamente en mi historial de accesos |
-| **En** | el sistema de autenticación de TravelHub, operando en condiciones normales de producción |
+| **En** | el sistema de autenticación de TravelHub, operando normalmente |
 | **Quiero** | que el sistema exija un segundo factor de autenticación (código OTP enviado a mi correo o SMS registrado) antes de conceder acceso a mi cuenta, reservas e información de pago, y que bloquee la sesión tras cinco intentos fallidos consecutivos |
 | **Para** | garantizar que un atacante que haya robado o adivinado mis credenciales no pueda suplantar mi identidad ni acceder a mi historial de reservas, datos tokenizados de tarjeta ni preferencias personales |
 | **Esto debe suceder** | el 100% de los intentos de inicio de sesión que presenten señales de contexto inusual (ubicación nueva, dispositivo desconocido, IP de alto riesgo) |
