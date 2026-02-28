@@ -216,7 +216,7 @@
 |---|---|
 | **Atributo** | Disponibilidad / Integridad |
 | **STRIDE** | Denegación de Servicio |
-| **Como** | TravelHub como gestor de la sincronización de inventario en tiempo real |
+| **Como** | administrador de la plataforma TravelHub responsable del inventario |
 | **Cuando** | un PMS integrado de un hotel asociado envía un volumen anormalmente alto de eventos de actualización de disponibilidad con datos contradictorios |
 | **En** | el servicio de sincronización de inventario de TravelHub, operando normalmente |
 | **Quiero** | que el sistema aplique rate limiting por origen PMS, active un circuit breaker que suspenda automáticamente la sincronización de esa propiedad ante comportamiento abusivo, y genere una alerta operacional inmediata, sin afectar la sincronización de los demás hoteles |
