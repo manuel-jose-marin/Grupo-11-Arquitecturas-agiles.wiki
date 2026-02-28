@@ -75,11 +75,11 @@
 | **Atributo** | Integridad |
 | **STRIDE** | Alteración |
 | **Como** | viajero legítimo de TravelHub |
-| **Cuando** | envío una solicitud de creación o modificación de reserva (tarifa, número de habitación, fechas, política de cancelación) desde mi navegador o app móvil hacia el servidor de TravelHub |
-| **En** | el canal HTTP/HTTPS entre el cliente y el microservicio de reservas, en condiciones normales de operación |
-| **Quiero** | que el sistema firme criptográficamente los parámetros críticos de la transacción en el origen y los verifique en el servidor antes de persistir cualquier cambio, rechazando solicitudes cuya firma no coincida |
-| **Para** | garantizar que ningún actor intermedio pueda modificar la tarifa, el tipo de habitación, las fechas o las políticas de cancelación durante el tránsito, ni inyectar parámetros maliciosos en la API de reservas |
-| **Esto debe suceder** | el 100% de las solicitudes de creación y modificación de reservas |
+| **Cuando** | creo o modifico una reserva (tarifa, tipo de habitación, fechas, política de cancelación) desde mi navegador o app móvil |
+| **En** | el flujo de comunicación entre el cliente y el microservicio de reservas, en condiciones normales de operación |
+| **Quiero** | que TravelHub firme criptográficamente los valores críticos de la reserva a una validación de integridad emitida por el sistema (por ejemplo, un identificador de cotización/confirmación con sello de integridad) y que el servidor valide esa integridad antes de aplicar cualquier cambio |
+| **Para** | evitar que un tercero o un error de integración altere la tarifa, las fechas, el tipo de habitación o la política de cancelación durante el tránsito o en la construcción de la solicitud, garantizando que el servidor solo persista información válida y autorizadas |
+| **Esto debe suceder** | en el 100% de las solicitudes de creación y modificación de reservas |
 
 ---
 
@@ -93,10 +93,10 @@
 | **STRIDE** | Repudio |
 | **Como** | TravelHub como plataforma procesadora de pagos |
 | **Cuando** | un viajero autenticado confirma y autoriza el pago de una reserva |
-| **En** | el servicio de pagos de TravelHub, integrado con los proveedores Stripe, Mercado Pago, OpenPay y PayPal, en operación normal |
-| **Quiero** | que el sistema genere y almacene de forma inmutable un registro de auditoría firmado que incluya la identidad autenticada del usuario, timestamp exacto, dirección IP, huella del dispositivo, monto, moneda y referencia de transacción del proveedor de pago |
-| **Para** | poder demostrar de forma irrefutable que el usuario autenticado fue quien autorizó el pago, impidiendo que un viajero inicie contracargos fraudulentos alegando no haber realizado la transacción |
-| **Esto debe suceder** | el 100% de las transacciones de pago procesadas, exitosas o fallidas, en la plataforma |
+| **En** | el servicio de pagos de TravelHub, integrado con proveedores (Stripe, Mercado Pago, OpenPay, PayPal), en operación normal |
+| **Quiero** | que el sistema genere un registro de auditoría inmutable y verificable para cada intento de pago (exitoso o fallido), incluyendo: identidad autenticada del usuario, timestamp, IP/origen, huella del dispositivo (o identificador equivalente), reserva asociada, monto, moneda, proveedor, referencia del proveedor, y resultado/estado del pago |
+| **Para** | poder demostrar de forma confiable quién autorizó el pago, cuándo y bajo qué contexto, reduciendo repudio y soportando investigación de contracargos y disputas |
+| **Esto debe suceder** | en el 100% de las transacciones de pago procesadas (exitosas o fallidas) |
 
 ---
 
